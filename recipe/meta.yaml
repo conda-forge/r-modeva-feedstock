@@ -1,15 +1,15 @@
-{% set version = "3.46" %}
+{% set version = "3.49" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-modeva
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/modEvA_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/modEvA/modEvA_{{ version }}.tar.gz
-  sha256: b0a5aabf1a723a2360b6880066ff1734a61aeefbbba3c6c478c50c7244dba150
+  sha256: fc9128b95850f2e7e26378762e9bf367d0f4d8f8d8a27655a7df008ebc4ed8e0
 
 build:
   number: 0
